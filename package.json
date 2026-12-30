@@ -8,7 +8,7 @@
     "lint": "eslint",
     "test": "node --test tests/quoteInput.test.ts",
     "typecheck": "next typegen && tsc --noEmit",
-    "test:access": "node --test tests/access.test.ts"
+    "test:backend": "node --test tests/access.test.ts tests/passwordReset.test.ts"
   },
   "dependencies": {
     "@aws-amplifygen3/backend-client-js": "^1.0.0",

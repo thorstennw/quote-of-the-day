@@ -1,12 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useSession } from "@/components/SessionProvider";
 import { authErrorMessage } from "@/lib/authErrors";
 import { backend } from "@/lib/backend";
-
-const MIN_PASSWORD_LENGTH = 8;
+import { MIN_PASSWORD_LENGTH } from "@/lib/password";
 
 export default function SignInPage() {
   const router = useRouter();
@@ -62,6 +62,11 @@ export default function SignInPage() {
           {isNew ? "Create account" : "Sign in"}
         </button>
       </form>
+      {!isNew && (
+        <p>
+          <Link href="/reset-password/">Forgot your password?</Link>
+        </p>
+      )}
       <button
         type="button"
         className="link-button"
