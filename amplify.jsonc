@@ -1,0 +1,20 @@
+{
+  "name": "quote-of-the-day",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "out"
+  },
+  "backend": {
+    "auth": {
+      "appName": "Quote of the Day",
+      "emailAndPassword": {
+        "enabled": true
+      }
+    }
+  }
+}
