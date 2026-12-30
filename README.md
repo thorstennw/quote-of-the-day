@@ -32,12 +32,12 @@ Open the address it prints, usually http://localhost:3000.
 
 ```bash
 npm test               # input validation
-npm run test:access    # who can read and change what; needs the app running
+npm run test:backend   # access rules and password reset; needs the app running
 npm run lint
 npm run typecheck
 ```
 
-`test:access` creates two test users in the local database and deletes them again.
+`test:backend` creates test users in the local database and deletes them again. Emails sent by the local app, such as password reset links, appear at http://localhost:8025.
 
 ## Deploy
 

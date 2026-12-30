@@ -1,4 +1,4 @@
-// Runs against the local backend only: `npm run test:access` while the app is running.
+// Runs against the local backend only: `npm run test:backend` while the app is running.
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
